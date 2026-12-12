@@ -3,6 +3,6 @@
 **dionebraga/dionebraga** ✨README.md✨ 
 
 - 🔭 Atualmente estou trabalhando como Facilitadora de Qualidade de Software e Análise de Dados 
-- 🌱 Estou aprendendo Machine Learning Engineering..
+- 🌱 Sou Machine Learning Engineering..
 - 👯 Colaborando para transformar pessoas e impactar comunidades..
 - 😄 Apelido: Di
